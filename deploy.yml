@@ -1,0 +1,6 @@
+- hosts: local
+  tasks:
+    - name: Deploy JAR file
+      copy:
+        src: target/HelloMaven-1.0-SNAPSHOT.jar
+        dest: "{{ lookup('env', 'HOME') }}/HelloMaven.jar"
